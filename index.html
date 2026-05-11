@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <a href="index.html"><h1>
+            <img loading="eager" decoding="async" src="images/HB_Logo.png" alt="Logo">
+            Computers
+        </h1></a>
+
+        <nav class="navbar">
+            <a href="index.html" class="active">Home</a>
+            <a href="upgrademypc.html">Upgrade My PC</a>
+            <a href="buildapc.html">Build a PC</a>
+            <a href="contacts.html">Contacts</a>
+        </nav>
+
+        <div class="header-right">
+            <a href="order.html" class="cart-status">
+                Cart: <span id="cartCount">0</span>
+            </a>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+    <main class="home">
+
+        <h2>Welcome</h2>
+        <p>HB Computers offers affordable PCs, computer parts, and expert build assistance for students, gamers, and professionals.</p>
+
+        <h3>Featured PC Builds</h3>
+        <div class="grid">
+            <div class="card">
+                <img loading="lazy" decoding="async" src="images/Student PC.png" alt="Student Build">
+                <h3>Student Build</h3>
+                <p class="PC-description">Perfect for schoolwork, browsing, and online classes.</p>
+                <ul>
+                <li>Ryzen 5 5600G</li>
+                <li>RX Vega 7 Graphics</li>
+                <li>B450M Motherboard</li>
+                <li>16GB RAM</li>
+                <li>512GB SSD</li>
+                </ul>
+                <p class="PC-price">
+                    <strong>
+                        ₱25,000
+                    </strong>
+                </p>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+            <div class="card">
+                <img loading="lazy" decoding="async" src="images/Gaming PC.jpg" alt="Gaming Build">
+                <h3>Gaming Build</h3>
+                <p class="PC-description">Entry Level Gaming PC. Great for modern games with smooth performance.</p>
+                <ul>
+                <li>AMD Ryzen 5 5600x</li>
+                <li>B550M Motherboard</li>
+                <li>RTX 4060</li>
+                <li>DDR4 16GB RAM</li>
+                <li>512GB SSD</li>
+                </ul>
+                <p class="PC-price">
+                    <strong>
+                        ₱55,000
+                    </strong>
+                </p>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+            <div class="card">
+                <img loading="lazy" decoding="async" src="images/Office PC.png" alt="Office Build">
+                <h3>Office Build</h3>
+                <p class="PC-description">Reliable for office work, documents, and multitasking.</p>
+                <ul>
+                <li>Intel i3-12100</li>
+                <li>Intel UHD Graphics 730</li>
+                <li>H610M Motherboard</li>
+                <li>8GB RAM</li>
+                <li>256GB SSD</li>
+                </ul>
+                <p class="PC-price">
+                    <strong>
+                        ₱20,000
+                    </strong>
+                </p>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+        </div>
+        <section class="shop">
+
+        <h2>Categories</h2>
+
+        <div class="category-wrapper">
+
+            <!-- CPU ROW -->
+            <div class="category-row">
+                <h3>CPU</h3>
+            <div class="products-row">
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/R5 5600g.jpg">
+                <p>Ryzen 5 5600G</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>6 cores, 12 threads</li>
+                    <li>3.9 GHz base clock, 4.4 GHz boost</li>
+                    <li>Integrated Radeon Vega 7 graphics</li>
+                    <li>AM4 socket, PCIe 3.0</li>
+                    </ul>
+                </div>
+                <span>₱7,500</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/Intel i5-12400F.png">
+                <p>Intel i5-12400F</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>6 cores, 12 threads</li>
+                    <li>2.5 GHz base clock, 4.4 GHz boost</li>
+                    <li>Intel UHD Graphics 730</li>
+                    <li>LGA1700 socket, PCIe 4.0</li>
+                    </ul>
+                </div>
+                <span>₱9,500</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/Ryzen 7 5700X.jpg">
+                <p>Ryzen 7 5700X</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>8 cores, 16 threads</li>
+                    <li>3.4 GHz base clock, 4.6 GHz boost</li>
+                    <li>Integrated Radeon RX 6700 XT graphics</li>
+                    <li>AM4 socket, PCIe 4.0</li>
+                    </ul>
+                </div>
+                <span>₱11,500</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/Intel i3-12100.png">
+                <p>Intel i3-12100</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>4 cores, 8 threads</li>
+                    <li>3.3 GHz base clock, 4.3 GHz boost</li>
+                    <li>Intel UHD Graphics 730</li>
+                    <li>LGA1700 socket, PCIe 4.0</li>
+                    </ul>
+                </div>
+                <span>₱5,500</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/Ryzen 3 3200G.png">
+                <p>Ryzen 3 3200G</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>4 cores, 8 threads</li>
+                    <li>3.5 GHz base clock, 3.9 GHz boost</li>
+                    <li>Integrated Radeon Vega 3 graphics</li>
+                    <li>AM4 socket, PCIe 3.0</li>
+                    </ul>
+                </div>
+                <span>₱4,000</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/Ryzen 5 3600.jpg">
+                <p>Ryzen 5 3600</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>6 cores, 12 threads</li>
+                    <li>3.6 GHz base clock, 4.2 GHz boost</li>
+                    <li>Integrated Radeon Vega 6 graphics</li>
+                    <li>AM4 socket, PCIe 3.0</li>
+                    </ul>
+                </div>
+                <span>₱6,800</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            </div>
+            </div>
+
+            <!-- MOTHERBOARD ROW -->
+            <div class="category-row">
+                <h3>Motherboard</h3>
+            <div class="products-row">
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/B450M DS3H.png">
+                <p>GIGABYTE B450M DS3H</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>AM4 socket, PCIe 3.0</li>
+                    <li>DDR4 support, 3200MHz</li>
+                    <li>1x PCIe x16 slot</li>
+                    <li>2x USB 3.2 Gen 2 ports</li>
+                    </ul>
+                </div>
+                <span>₱4,000</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/B660M DS3H.png">
+                <p>GIGABYTE B660M DS3H</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>LGA1700 socket, PCIe 4.0</li>
+                    <li>DDR5 support, 4800MHz</li>
+                    <li>1x PCIe x16 slot</li>
+                    <li>2x USB 3.2 Gen 2 ports</li>
+                    </ul>
+                </div>
+                <span>₱6,000</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/A520m.png">
+                <p>MSI A520M Pro</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>AM4 socket, PCIe 3.0</li>
+                    <li>DDR4 support, 3200MHz</li>
+                    <li>1x PCIe x16 slot</li>
+                    <li>2x USB 3.2 Gen 2 ports</li>
+                    </ul>
+                </div>
+                <span>₱3,800</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/H610M-K.png">
+                <p>ASUS H610M-K</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>LGA1700 socket, PCIe 4.0</li>
+                    <li>DDR5 support, 4800MHz</li>
+                    <li>1x PCIe x16 slot</li>
+                    <li>2x USB 3.2 Gen 2 ports</li>
+                    </ul>
+                </div>
+                <span>₱3,500</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/X570.png">
+                <p>AORUS X570</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>AM4 socket, PCIe 3.0</li>
+                    <li>DDR4 support, 3200MHz</li>
+                    <li>1x PCIe x16 slot</li>
+                    <li>2x USB 3.2 Gen 2 ports</li>
+                    </ul>
+                </div>
+                <span>₱8,500</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/B550M-A Pro.png">
+                <p>MSI B550M-A Pro</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>AM4 socket, PCIe 3.0</li>
+                    <li>DDR4 support, 3200MHz</li>
+                    <li>1x PCIe x16 slot</li>
+                    <li>2x USB 3.2 Gen 2 ports</li>
+                    </ul>
+                </div>
+                <span>₱5,500</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            </div>
+            </div>
+
+            <!-- RAM ROW -->
+            <div class="category-row">
+                <h3>Memory</h3>
+            <div class="products-row">
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/Kingston DDR4.png">
+                <p>Kingston 8GB DDR4</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>8GB DDR4 RAM</li>
+                    <li>3200MHz speed</li>
+                    <li>CL16 latency</li>
+                    </ul>
+                </div>
+                <span>₱1,800</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/Kingston DDR4.png">
+                <p>Kingston 16GB DDR4</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>16GB DDR4 RAM</li>
+                    <li>3200MHz speed</li>
+                    <li>CL16 latency</li>
+                    </ul>
+                </div>
+                <span>₱3,200</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/Kingston DDR4.png">
+                <p>Kingston 32GB DDR4</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>32GB DDR4 RAM</li>
+                    <li>3200MHz speed</li>
+                    <li>CL16 latency</li>
+                    </ul>
+                </div>
+                <span>₱6,000</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/DDR5 RAM.jpg">
+                <p>T-FORCE 8GB DDR5</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>8GB DDR5 RAM</li>
+                    <li>4800MHz speed</li>
+                    <li>CL32 latency</li>
+                    </ul>
+                </div>
+                <span>₱2,800</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/DDR5 RAM.jpg">
+                <p>T-FORCE 16GB DDR5</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>16GB DDR5 RAM</li>
+                    <li>4800MHz speed</li>
+                    <li>CL32 latency</li>
+                    </ul>
+                </div>
+                <span>₱5,500</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/Kingston DDR4.png">
+                <p>Kingston 4GB DDR4</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>4GB DDR4 RAM</li>
+                    <li>3200MHz speed</li>
+                    <li>CL16 latency</li>
+                    </ul>
+                </div>
+                <span>₱1,200</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+        </div>
+        </div>
+
+            <!-- GPU ROW -->
+            <div class="category-row">
+                <h3>Graphics</h3>
+            <div class="products-row">
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/GTX 1650.png">
+                <p>GIGABYTE GTX 1650</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>12GB GDDR5 memory</li>
+                    <li>1407MHz core clock</li>
+                    <li>1920 CUDA cores</li>
+                    </ul>
+                </div>
+                <span>₱9,000</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/RTX 4060.png">
+                <p>GIGABYTE RTX 4060</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>8GB GDDR6 memory</li>
+                    <li>2232MHz core clock</li>
+                    <li>3840 CUDA cores</li>
+                    </ul>
+                </div>
+                <span>₱22,000</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/RTX 3060.png">
+                <p>GIGABYTE RTX 3060</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>8GB GDDR6 memory</li>
+                    <li>1777MHz core clock</li>
+                    <li>3840 CUDA cores</li>
+                    </ul>
+                </div>
+                <span>₱18,000</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/RX6600.png">
+                <p>ASUS RX 6600</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>8GB GDDR6 memory</li>
+                    <li>2232MHz core clock</li>
+                    <li>3840 CUDA cores</li>
+                    </ul>
+                </div>
+                <span>₱15,000</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/RTX 4070.png">
+                <p>ASUS RTX 4070</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>8GB GDDR6 memory</li>
+                    <li>2232MHz core clock</li>
+                    <li>3840 CUDA cores</li>
+                    </ul>
+                </div>
+                <span>₱35,000</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/1660 Super.png">
+                <p>GTX 1660 Super</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>8GB GDDR6 memory</li>
+                    <li>1777MHz core clock</li>
+                    <li>3840 CUDA cores</li>
+                    </ul>
+                </div>
+                <span>₱13,500</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            </div>
+            </div>
+
+            <!-- STORAGE ROW -->
+            <div class="category-row">
+                <h3>Storage</h3>
+            <div class="products-row">
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/M.2 SSD 256gb.png">
+                <p>SAMSUNG 256GB M.2 SSD</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>256GB capacity</li>
+                    <li>3,200 MB/s read speed</li>
+                    <li>1,800 MB/s write speed</li>
+                    </ul>
+                </div>
+                <span>₱2,500</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/M.2 512gb SSD.png">
+                <p>SAMSUNG 512GB M.2 SSD</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>512GB capacity</li>
+                    <li>3,200 MB/s read speed</li>
+                    <li>1,800 MB/s write speed</li>
+                    </ul>
+                </div>
+                <span>₱3,500</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/M.2 1tb SSD.png">
+                <p>SAMSUNG 1TB M.2 SSD</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>1TB capacity</li>
+                    <li>3,200 MB/s read speed</li>
+                    <li>1,800 MB/s write speed</li>
+                    </ul>
+                </div>
+                <span>₱5,000</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/SATA SSD.png">
+                <p>GIGABYTE 256GB SATA SSD</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>256GB capacity</li>
+                    <li>550 MB/s read speed</li>
+                    <li>500 MB/s write speed</li>
+                    </ul>
+                </div>
+                <span>₱1,500</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/SATA SSD.png">
+                <p>GIGABYTE 512GB SATA SSD</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>512GB capacity</li>
+                    <li>2,800 MB/s read speed</li>
+                    <li>1,600 MB/s write speed</li>
+                    </ul>
+                </div>
+                <span>₱2,500</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+            <div class="product">
+                <img loading="lazy" decoding="async" src="images/SATA SSD.png">
+                <p>GIGABYTE 1TB SATA SSD</p>
+                <div class="specs">
+                    Specs: <ul>
+                    <li>1TB capacity</li>
+                    <li>2,800 MB/s read speed</li>
+                    <li>1,600 MB/s write speed</li>
+                    </ul>
+                </div>
+                <span>₱3,500</span>
+                <a href="index.html"><button class="buy-button">
+                    Buy now
+                </button></a>
+                <a href="index.html"><button class="add-to-cart-button">
+                    Add to Cart
+                </button></a>
+            </div>
+
+        </div>
+        </div>
+
+        <div class="category-row">
+            <h3>Power Supply</h3>
+        <div class="products-row">
+
+        <div class="product">
+            <img loading="lazy" decoding="async" src="images/CV450 PSU.png">
+            <p>Corsair CV450W PSU</p>
+            <div class="specs">
+                Specs: <ul>
+                <li>450W power output</li>
+                <li>80 Plus Bronze certified</li>
+                <li>120mm cooling fan</li>
+                </ul>
+            </div>
+            <span>₱1,800</span>
+            <a href="index.html"><button class="buy-button">
+                Buy now
+            </button></a>
+            <a href="index.html"><button class="add-to-cart-button">
+                Add to Cart
+            </button></a>
+        </div>
+
+        <div class="product">
+            <img loading="lazy" decoding="async" src="images/CX550 PSU.png">
+            <p>Corsair CX550W PSU</p>
+            <div class="specs">
+                Specs: <ul>
+                <li>550W power output</li>
+                <li>80 Plus Bronze certified</li>
+                <li>120mm cooling fan</li>
+                </ul>
+            </div>
+            <span>₱2,500</span>
+            <a href="index.html"><button class="buy-button">
+                Buy now
+            </button></a>
+            <a href="index.html"><button class="add-to-cart-button">
+                Add to Cart
+            </button></a>
+        </div>
+
+        <div class="product">
+            <img loading="lazy" decoding="async" src="images/CX650 PSU.png">
+            <p>Corsair CX650W PSU</p>
+            <div class="specs">
+                Specs: <ul>
+                <li>650W power output</li>
+                <li>80 Plus Bronze certified</li>
+                <li>120mm cooling fan</li>
+                </ul>
+            </div>
+            <span>₱3,500</span>
+            <a href="index.html"><button class="buy-button">
+                Buy now
+            </button></a>
+            <a href="index.html"><button class="add-to-cart-button">
+                Add to Cart
+            </button></a>
+        </div>
+
+        <div class="product">
+            <img loading="lazy" decoding="async" src="images/CX750 PSU.png">
+            <p>Corsair CX750W PSU</p>
+            <div class="specs">
+                Specs: <ul>
+                <li>750W power output</li>
+                <li>80 Plus Bronze certified</li>
+                <li>120mm cooling fan</li>
+                </ul>
+            </div>
+            <span>₱4,500</span>
+            <a href="index.html"><button class="buy-button">
+                Buy now
+            </button></a>
+            <a href="index.html"><button class="add-to-cart-button">
+                Add to Cart
+            </button></a>
+        </div>
+
+        <div class="product">
+            <img loading="lazy" decoding="async" src="images/RM850e PSU.png">
+            <p>Corsair RM850e PSU</p>
+            <div class="specs">
+                Specs: <ul>
+                <li>850W power output</li>
+                <li>80 Plus Gold certified</li>
+                <li>120mm cooling fan</li>
+                </ul>
+            </div>
+            <span>₱5,500</span>
+            <a href="index.html"><button class="buy-button">
+                Buy now
+            </button></a>
+            <a href="index.html"><button class="add-to-cart-button">
+                Add to Cart
+            </button></a>
+        </div>
+
+        <div class="product">
+            <img loading="lazy" decoding="async" src="images/RM1000 PSU.png">
+            <p>Corsair RM1000 PSU</p>
+            <div class="specs">
+                Specs: <ul>
+                <li>1000W power output</li>
+                <li>80 Plus Gold certified</li>
+                <li>120mm cooling fan</li>
+                </ul>
+            </div>
+            <span>₱7,000</span>
+            <a href="index.html"><button class="buy-button">
+                Buy now
+            </button></a>
+            <a href="index.html"><button class="add-to-cart-button">
+                Add to Cart
+            </button></a>
+        </div>
+
+        </div>
+        </div>
+
+        <div class="category-row">
+            <h3>Case</h3>
+        <div class="products-row">
+        <div class="product">
+            <img loading="lazy" decoding="async" src="images/Corsair MT-ATX.jpeg">
+            <p>Corsair Mid-Tower ATX Case</p>
+            <div class="specs">
+                Specs: <ul>
+                <li>Mid-Tower form factor</li>
+                <li>ATX compatibility</li>
+                <li>Front panel USB 3.0 ports</li>
+                </ul>
+            </div>
+            <span>₱5,850</span>
+            <a href="index.html"><button class="buy-button">
+                Buy now
+            </button></a>
+            <a href="index.html"><button class="add-to-cart-button">
+                Add to Cart
+            </button></a>
+        </div>
+
+        <div class="product">
+            <img loading="lazy" decoding="async" src="images/Deepcool MT-ATX.jpeg">
+            <p>Deepcool Mid-Tower ATX Case</p>
+            <div class="specs">
+                Specs: <ul>
+                <li>Mid-Tower form factor</li>
+                <li>ATX compatibility</li>
+                <li>Front panel USB 3.0 ports</li>
+                </ul>
+            </div>
+            <span>₱3,650</span>
+            <a href="index.html"><button class="buy-button">
+                Buy now
+            </button></a>
+            <a href="index.html"><button class="add-to-cart-button">
+                Add to Cart
+            </button></a>
+        </div>
+
+        <div class="product">
+            <img loading="lazy" decoding="async" src="images/ASUS MT-ATX.jpeg">
+            <p>ASUS TUF Mid-Tower ATX Case</p>
+            <div class="specs">
+                Specs: <ul>
+                <li>Mid-Tower form factor</li>
+                <li>ATX compatibility</li>
+                <li>Front panel USB 3.0 ports</li>
+                </ul>
+            </div>
+            <span>₱9,750</span>
+            <a href="index.html"><button class="buy-button">
+                Buy now
+            </button></a>
+            <a href="index.html"><button class="add-to-cart-button">
+                Add to Cart
+            </button></a>
+        </div>
+
+        <div class="product">
+            <img loading="lazy" decoding="async" src="images/Trendsonic Micro-ATX.jpeg">
+            <p>Trendsonic Micro-ATX Case</p>
+            <div class="specs">
+                Specs: <ul>
+                <li>Micro-ATX form factor</li>
+                <li>Compact design</li>
+                <li>Front panel USB 3.0 ports</li>
+                </ul>
+            </div>
+            <span>₱1,428</span>
+            <a href="index.html"><button class="buy-button">
+                Buy now
+            </button></a>
+            <a href="index.html"><button class="add-to-cart-button">
+                Add to Cart
+            </button></a>
+        </div>
+
+        <div class="product">
+            <img loading="lazy" decoding="async" src="images/Darkflash Micro-ATX.jpeg">
+            <p>Darkflash Micro-ATX Case</p>
+            <div class="specs">
+                Specs: <ul>
+                <li>Micro-ATX form factor</li>
+                <li>Compact design</li>
+                <li>Front panel USB 3.0 ports</li>
+                </ul>
+            </div>
+            <span>₱1,395</span>
+            <a href="index.html"><button class="buy-button">
+                Buy now
+            </button></a>
+            <a href="index.html"><button class="add-to-cart-button">
+                Add to Cart
+            </button></a>
+        </div>
+
+        <div class="product">
+            <img loading="lazy" decoding="async" src="images/NZXT H3 Micro-ATX.jpg">
+            <p>NZXT H3 Micro-ATX Case</p>
+            <div class="specs">
+                Specs: <ul>
+                <li>Micro-ATX form factor</li>
+                <li>Compact design</li>
+                <li>Front panel USB 3.0 ports</li>
+                </ul>
+            </div>
+            <span>₱3,450</span>
+            <a href="index.html"><button class="buy-button">
+                Buy now
+            </button></a>
+            <a href="index.html"><button class="add-to-cart-button">
+                Add to Cart
+            </button></a>
+        </div>
+
+        </div>
+        </div>
+
+        </div>
+        </section>
+    </main>
+    <footer>
+        <p>2026 HB Computers | All rights reserved</p>
+    </footer>
+
+    <button id="backToTop" class="back-to-top">↑</button>
+    <script>
+        function toggleMenu() {
+            const navbar = document.querySelector('.navbar');
+            navbar.classList.toggle('active');
+        }
+
+        // Close menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const navbar = document.querySelector('.navbar');
+            const hamburger = document.querySelector('.hamburger');
+
+            if (!navbar.contains(event.target) && !hamburger.contains(event.target)) {
+                navbar.classList.remove('active');
+            }
+        });
+
+        // Enhanced cart functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const cartKey = 'hbCartItems';
+            const cartCountEl = document.getElementById('cartCount');
+
+            function getProductName(element) {
+                const card = element.closest('.card, .product');
+                if (!card) return 'this item';
+                const title = card.querySelector('h3, p');
+                return title ? title.textContent.trim() : 'this item';
+            }
+
+            function getProductPrice(element) {
+                const card = element.closest('.card, .product');
+                if (!card) return '₱0';
+                const priceEl = card.querySelector('.PC-price strong, .product span');
+                return priceEl ? priceEl.textContent.trim() : '₱0';
+            }
+
+            function loadCart() {
+                const raw = localStorage.getItem(cartKey);
+                try {
+                    return raw ? JSON.parse(raw) : [];
+                } catch (error) {
+                    return [];
+                }
+            }
+
+            function saveCart(items) {
+                localStorage.setItem(cartKey, JSON.stringify(items));
+                updateCartCount();
+            }
+
+            function updateCartCount() {
+                const count = loadCart().length;
+                if (cartCountEl) {
+                    cartCountEl.textContent = count;
+                }
+            }
+
+            function addToCart(name, price) {
+                const items = loadCart();
+                items.push({ name, price });
+                saveCart(items);
+
+                // Show success message
+                showNotification(`${name} added to cart!`, 'success');
+            }
+
+            function showNotification(message, type = 'info') {
+                const notification = document.createElement('div');
+                notification.className = `notification ${type}`;
+                notification.textContent = message;
+                notification.style.cssText = `
+                    position: fixed;
+                    top: 100px;
+                    right: 20px;
+                    background: ${type === 'success' ? '#00ff88' : '#00abf0'};
+                    color: white;
+                    padding: 15px 20px;
+                    border-radius: 10px;
+                    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+                    z-index: 10000;
+                    font-weight: 600;
+                    animation: slideIn 0.3s ease;
+                `;
+
+                document.body.appendChild(notification);
+
+                setTimeout(() => {
+                    notification.style.animation = 'slideOut 0.3s ease';
+                    setTimeout(() => notification.remove(), 300);
+                }, 3000);
+            }
+
+            document.querySelectorAll('.add-to-cart-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const name = getProductName(this);
+                    const price = getProductPrice(this);
+                    addToCart(name, price);
+                });
+            });
+
+            document.querySelectorAll('.buy-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const name = getProductName(this);
+                    const price = getProductPrice(this);
+                    addToCart(name, price);
+                    // Redirect to order page
+                    setTimeout(() => {
+                        window.location.href = 'order.html';
+                    }, 1000);
+                });
+            });
+
+            updateCartCount();
+            initProductSliders();
+        });
+
+        // Back to top button
+        const backToTopButton = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopButton.classList.add('show');
+            } else {
+                backToTopButton.classList.remove('show');
+            }
+        });
+
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        function initProductSliders() {
+            if (window.innerWidth <= 768) return; // No sliders on mobile
+
+            document.querySelectorAll('.category-row').forEach((row) => {
+                const productsRow = row.querySelector('.products-row');
+                if (!productsRow || row.querySelector('.slider-controls')) return;
+
+                const controls = document.createElement('div');
+                controls.className = 'slider-controls';
+
+                const prevButton = document.createElement('button');
+                prevButton.type = 'button';
+                prevButton.className = 'slider-button slider-prev';
+                prevButton.textContent = '◀';
+
+                const nextButton = document.createElement('button');
+                nextButton.type = 'button';
+                nextButton.className = 'slider-button slider-next';
+                nextButton.textContent = '▶';
+
+                controls.appendChild(prevButton);
+                controls.appendChild(nextButton);
+                row.insertBefore(controls, productsRow);
+
+                const scrollAmount = Math.max(productsRow.clientWidth * 0.85, 320);
+
+                function updateButtonState() {
+                    prevButton.disabled = productsRow.scrollLeft <= 0;
+                    nextButton.disabled = productsRow.scrollLeft + productsRow.clientWidth >= productsRow.scrollWidth - 1;
+                }
+
+                prevButton.addEventListener('click', () => {
+                    productsRow.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+                });
+
+                nextButton.addEventListener('click', () => {
+                    productsRow.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+                });
+
+                productsRow.addEventListener('scroll', updateButtonState);
+                window.addEventListener('resize', updateButtonState);
+                updateButtonState();
+            });
+        }
+
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes slideIn {
+                from { transform: translateX(100%); opacity: 0; }
+                to { transform: translateX(0); opacity: 1; }
+            }
+            @keyframes slideOut {
+                from { transform: translateX(0); opacity: 1; }
+                to { transform: translateX(100%); opacity: 0; }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <a href="index.html"><h1>
+            <img src="images/HB_Logo.png" alt="Logo">
+            Computers
+        </h1></a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="upgrademypc.html">Upgrade My PC</a>
+            <a href="buildapc.html">Build a PC</a>
+            <a href="contacts.html">Contacts</a>
+        </nav>
+
+        <div class="header-right">
+            <a href="order.html" class="cart-status">
+                Cart: <span id="cartCount">0</span>
+            </a>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="order-page">
+        <section class="order-hero">
+            <h2>Your Order</h2>
+            <p>Review the items in your cart before checkout.</p>
+        </section>
+
+        <section class="order-content">
+            <div class="order-summary card" id="orderSummary">
+                <p>Loading your cart...</p>
+            </div>
+
+            <div class="order-actions card">
+                <button id="checkoutButton" class="checkout-button">Proceed to Checkout</button>
+                <a href="index.html"><button class="buy-button">Continue Shopping</button></a>
+                <button id="clearCartButton" class="clear-button">Clear Cart</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026 HB Computers | All rights reserved</p>
+    </footer>
+
+    <script>
+        const cartKey = 'hbCartItems';
+        const cartCountEl = document.getElementById('cartCount');
+        const orderSummary = document.getElementById('orderSummary');
+        const clearCartButton = document.getElementById('clearCartButton');
+
+        function loadCart() {
+            const raw = localStorage.getItem(cartKey);
+            try {
+                return raw ? JSON.parse(raw) : [];
+            } catch (error) {
+                return [];
+            }
+        }
+
+        function saveCart(items) {
+            localStorage.setItem(cartKey, JSON.stringify(items));
+            updateCartCount();
+        }
+
+        function updateCartCount() {
+            const count = loadCart().length;
+            if (cartCountEl) {
+                cartCountEl.textContent = count;
+            }
+        }
+
+        function renderOrder() {
+            const items = loadCart();
+            orderSummary.innerHTML = '';
+
+            if (!items.length) {
+                orderSummary.innerHTML = '<p>Your cart is empty. Add items from the homepage to start an order.</p>';
+                return;
+            }
+
+            const list = document.createElement('ul');
+            let total = 0;
+
+            items.forEach(item => {
+                const li = document.createElement('li');
+                li.textContent = `${item.name} — ${item.price}`;
+                list.appendChild(li);
+
+                const amount = parseInt(item.price.replace(/[^0-9]/g, ''), 10);
+                if (!isNaN(amount)) {
+                    total += amount;
+                }
+            });
+
+            const totalEl = document.createElement('p');
+            totalEl.style.marginTop = '1em';
+            totalEl.style.fontWeight = '700';
+            totalEl.textContent = `Total: ₱${total.toLocaleString()}`;
+
+            orderSummary.appendChild(list);
+            orderSummary.appendChild(totalEl);
+        }
+
+        const checkoutButton = document.getElementById('checkoutButton');
+        
+        checkoutButton.addEventListener('click', function() {
+            const items = loadCart();
+            if (items.length === 0) {
+                alert('Your cart is empty. Add items before checking out.');
+                return;
+            }
+            alert('Thank you for your order! Proceeding to payment...');
+            // TODO: Integrate with actual payment gateway
+            saveCart([]);
+            renderOrder();
+        });
+
+        clearCartButton.addEventListener('click', function() {
+            if (confirm('Are you sure you want to clear your cart?')) {
+                saveCart([]);
+                renderOrder();
+            }
+        });
+
+        updateCartCount();
+        renderOrder();
+    </script>
+    <script>
+        function toggleMenu() {
+            const navbar = document.querySelector('.navbar');
+            navbar.classList.toggle('active');
+        }
+
+        // Close menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const navbar = document.querySelector('.navbar');
+            const hamburger = document.querySelector('.hamburger');
+
+            if (!navbar.contains(event.target) && !hamburger.contains(event.target)) {
+                navbar.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>
